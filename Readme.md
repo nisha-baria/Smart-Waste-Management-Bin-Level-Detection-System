@@ -31,6 +31,7 @@ Protocols: MQTT / HTTP REST APIs
 
 ## 📂 Repository Structure
 
+'''text
 Smart-Waste-Management-Bin-Level-Detection-System/
 │
 ├── firmware/
